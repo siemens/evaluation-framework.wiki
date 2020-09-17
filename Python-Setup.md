@@ -16,12 +16,12 @@ Create a new Python environment following the [official instructions](https://do
 
 ## Usage ##
 
-The GUI of the Evaluation Framework developed in Python can be found [here](https://github.com/MD-cyb3/evaluation-framework/tree/master/VisualizationGUI).  
-To launch the GUI, [activate the Python environment](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#activating-an-environment), navigate to the [VisualizationGUI](https://github.com/MD-cyb3/evaluation-framework/tree/master/VisualizationGUI) folder and in the command line type 
+The GUI of the Evaluation Framework developed in Python can be found [here](https://github.com/siemens/evaluation-framework/tree/master/VisualizationGUI).  
+To launch the GUI, [activate the Python environment](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#activating-an-environment), navigate to the [VisualizationGUI](https://github.com/siemens/evaluation-framework/tree/master/VisualizationGUI) folder and in the command line type 
 
 ``python point_cloud.py [NameOfTheEvaluationToVisualize]``
 
-For further instructions on how to use the Python environment to launch the [GUI](https://github.com/MD-cyb3/evaluation-framework/tree/master/VisualizationGUI) please have a look at this [application example]().
+For further instructions on how to use the Python environment to launch the [GUI](https://github.com/siemens/evaluation-framework/tree/master/VisualizationGUI) please have a look at this [application example]().
 
 ---
 
