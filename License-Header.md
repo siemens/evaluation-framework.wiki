@@ -32,7 +32,7 @@ In files that you modify in your pull request, please add the following comment 
 ```// <your modifications> (C) <your company>, <year>, <your name> <your e-mail address (optional)>```
 
 Other License
-In case you want to publish your contribution under a different License than the Apache License, Version 2.0, please contact the [Author](mailto:m.dyck@gmx.net).
+In case you want to publish your contribution under a different License than the Apache License, Version 2.0, please contact the [author](mailto:m.dyck@gmx.net).
 
 ---
 
