@@ -18,7 +18,7 @@ Now, a new **menu entry** exists in your Unity editor, enabling the launch and r
 
 ## Usage ##
 
-For further instructions on how to use the Evaluation Framework's Unity component, please have a look at this [application example]().
+For further instructions on how to use the Evaluation Framework's Unity component, please have a look at this [application example](https://github.com/siemens/evaluation-framework/wiki/Demonstration-Project).
 
 ---
 
