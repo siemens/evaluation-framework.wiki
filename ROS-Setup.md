@@ -6,7 +6,7 @@ If you intent to incorporate ROS into the Evaluation Framework using [ROS\#](htt
 
 * [Ubuntu on Oracle VM VirtualBox](https://github.com/siemens/ros-sharp/wiki/User_Inst_UbuntuOnOracleVM)
 * [ROS on Ubuntu](https://github.com/siemens/ros-sharp/wiki/User_Inst_ROSOnUbuntu)
-  * The use case of using ROS alongside the Evaluation Framework as described in this [application example]() uses Ubuntu 16 and [ROS Kinetic](http://wiki.ros.org/kinetic). However, it should work equivalently with Ubuntu 18 and [ROS Melodic](http://wiki.ros.org/melodic).
+  * The use case of using ROS alongside the Evaluation Framework as described in this [application example](https://github.com/siemens/evaluation-framework/wiki/ROS-Incorporation) uses Ubuntu 16 and [ROS Kinetic](http://wiki.ros.org/kinetic). However, it should work equivalently with Ubuntu 18 and [ROS Melodic](http://wiki.ros.org/melodic).
 
 ## Usage ##
 
