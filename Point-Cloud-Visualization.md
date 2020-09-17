@@ -2,8 +2,8 @@
 
 Finally, this component visualizes the results of the previously simulated Unity executable in an interactive Python GUI. It does so by reading the **Results.txt** file created by the Evaluation Framework's second component.
 
-* Activate your Python environment as described [here](https://github.com/MD-cyb3/evaluation-framework/wiki/Python-Setup)
-* Navigate to the [VisualizationGUI](https://github.com/MD-cyb3/evaluation-framework/tree/master/VisualizationGUI) folder of the repository
+* Activate your Python environment as described [here](https://github.com/siemens/evaluation-framework/wiki/Python-Setup)
+* Navigate to the [VisualizationGUI](https://github.com/siemens/evaluation-framework/tree/master/VisualizationGUI) folder of the repository
 * Execute the following command (_NameOfTheEvaluationToVisualize_ is the previously specified name when defining the evaluation space, in this case **DemonstrationEvaluation**):
 
 ```
@@ -13,7 +13,7 @@ python point_cloud.py [NameOfTheEvaluationToVisualize]
 * optionally, you can specify a floating point value for the time scale at which simulations in Unity will be presented (see below), e.g. `--timeScale 0.5` for half execution speed
 * As a result, the Python GUI window opens:
 
-<img src="https://github.com/MD-cyb3/evaluation-framework/wiki/images/gui.PNG"/>
+<img src="https://github.com/siemens/evaluation-framework/wiki/images/gui.PNG"/>
 
 * The whole window can be resized as needed to fit any screen sizes, the fraction of the upper and lower part of the window can be resized individually
 
@@ -37,7 +37,7 @@ python point_cloud.py [NameOfTheEvaluationToVisualize]
 
 Feel free to play around with the GUI and its interactive elements as you wish and explore, how the GUI can be used to gain a deep understanding of the **Evaluation Space** and the influence of different **EvaluationParameters** on the **ObjectiveValues**
 
-### [Back to the Demonstration Project](https://github.com/MD-cyb3/evaluation-framework/wiki/Demonstration-Project) ###
+### [Back to the Demonstration Project](https://github.com/siemens/evaluation-framework/wiki/Demonstration-Project) ###
 
 ---
 
