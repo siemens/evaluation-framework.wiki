@@ -21,7 +21,7 @@ To launch the GUI, [activate the Python environment](https://docs.conda.io/proje
 
 ``python point_cloud.py [NameOfTheEvaluationToVisualize]``
 
-For further instructions on how to use the Python environment to launch the [GUI](https://github.com/siemens/evaluation-framework/tree/master/VisualizationGUI) please have a look at this [application example]().
+For further instructions on how to use the Python environment to launch the [GUI](https://github.com/siemens/evaluation-framework/tree/master/VisualizationGUI) please have a look at this [application example](https://github.com/siemens/evaluation-framework/wiki/Demonstration-Project).
 
 ---
 
