@@ -10,7 +10,7 @@ If you intent to incorporate ROS into the Evaluation Framework using [ROS\#](htt
 
 ## Usage ##
 
-Incorporating ROS into the Evaluation Framework's workflow was done for one very specific use case, and thus the source code in [EvaluationFrameworkROS](https://github.com/siemens/evaluation-framework/tree/master/EvaluationFrameworkROS) contains hard-coded sections specifically adapted to the corresponding use case. This repository does not contain the Unity project and all files required to reproduce this use case. However, the [application example]() and [respective source code](ttps://github.com/siemens/evaluation-framework/tree/master/EvaluationFrameworkROS) demonstrate, how [RosBridgeClient](https://github.com/siemens/ros-sharp/tree/master/Libraries/RosBridgeClient) of [ROS\#](https://github.com/siemens/ros-sharp) can easily be used to extend the Evaluation Framework.
+Incorporating ROS into the Evaluation Framework's workflow was done for one very specific use case, and thus the source code in [EvaluationFrameworkROS](https://github.com/siemens/evaluation-framework/tree/master/EvaluationFrameworkROS) contains hard-coded sections specifically adapted to the corresponding use case. This repository does not contain the Unity project and all files required to reproduce this use case. However, the [application example](https://github.com/siemens/evaluation-framework/wiki/ROS-Incorporation) and [respective source code](ttps://github.com/siemens/evaluation-framework/tree/master/EvaluationFrameworkROS) demonstrate, how [RosBridgeClient](https://github.com/siemens/ros-sharp/tree/master/Libraries/RosBridgeClient) of [ROS\#](https://github.com/siemens/ros-sharp) can easily be used to extend the Evaluation Framework.
 
 ---
 
