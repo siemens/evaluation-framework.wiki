@@ -15,7 +15,7 @@ From the main entry point of the [EvaluationFramework](https://github.com/siemen
 
 The following figure depicts how the parallel execution of simulations is realised in the EvaluationFramework:
 
-<img src="https://github.com/siemens/evaluation-framework/wiki/images/Execution2.png"/>
+<img src="https://github.com/siemens/evaluation-framework/wiki/images/Execution2_new.png"/>
 
 1. As previously mentioned, one object of the "SimulationInstanceHandler"-class is created for each combination of **EvaluationParameters**
 2. Executing simulations in parallel is realised through the [.NET Task Parallel Library (TPL)](https://docs.microsoft.com/en-gb/dotnet/api/system.threading.tasks.task?view=netcore-3.1) 
