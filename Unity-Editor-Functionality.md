@@ -25,6 +25,10 @@ After defining the complete **Evaluation Space**, the following sequence of acti
 2. The two classes "EvaluationParameterStorage" and "ObjectiveValueStorage" hold the same information and save the arrays of parameters into one .JSON-file, respectively, using [Newtonsoft Json.NET](https://github.com/JamesNK/Newtonsoft.Json)
 3. Finally, the Unity project is built into an executable
 
+## Changing Build Settings ##
+
+Following the above mentioned steps, the Unity project is automatically build into an executable in the end. Settings for building the project have to be changed inside the [EvaluationParameterStorage.cs](https://github.com/siemens/evaluation-framework/blob/master/Unity3D/EvaluationFrameworkUnity/Editor/ScriptableObjects/EvaluationParameterStorage.cs) file in the _BuildExecutable()_ function.
+
 ---
 
 © Siemens AG, 2020
