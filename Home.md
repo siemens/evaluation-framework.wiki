@@ -25,6 +25,10 @@ The Evaluation Framework is the result of [Michael Dyck's](https://github.com/MD
 
 ## General Information ##
 
+* [Contribution and Feedback](https://github.com/siemens/evaluation-framework/wiki/Contribution-and-Feedback)
+* [Platform Support](https://github.com/siemens/evaluation-framework/wiki/Software-Information)
+* [Software Version Requirements](https://github.com/siemens/evaluation-framework/wiki/Software-Information)
+* [External Dependencies](https://github.com/siemens/evaluation-framework/wiki/Software-Information)
 * [Contributors and Acknowledgements](https://github.com/siemens/evaluation-framework/wiki/Contributers-and-Acknowledgements)
 
 This Wiki is based on the structure of the [Wiki](https://github.com/siemens/ros-sharp/wiki) of the open source library [ROS\#](https://github.com/siemens/ros-sharp).
